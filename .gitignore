@@ -1,7 +1,6 @@
 __pycache__/
 *.py[cod]
 .venv/
-models/*.pth
 debug-*.log
 .cursor/
 .joycode/
